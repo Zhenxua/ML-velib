@@ -21,7 +21,8 @@ def to_regular_grid(raw: pd.DataFrame) -> pd.DataFrame:
     - Slots without an observation (outages, stations absent from a partial snapshot) stay NaN:
       no interpolation and no forward fill, so no value is ever borrowed from another time.
     - Static station attributes are filled on every slot. `capacity` is constant per station
-      (asserted), so filling its 26 missing snapshots is not a look-ahead.
+      (asserted), so filling its 1,920 missing values (24 snapshots per
+      station) is not a look-ahead.
     - `closed` is the *observed* closure at that slot only (is_renting == 0), with no look-ahead.
     """
     df = raw.copy()

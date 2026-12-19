@@ -1,6 +1,6 @@
 ---
 title: "Vélib' sous tension — Anticipating 'departure impossible' at 80 Vélib' stations"
-author: "Zhenxuan SUN — M2 Data Science, Université Paris-Saclay"
+author: "Zhenxuan SUN and Duc Hoang Viet NGUYEN — M2 Data Science, Université Paris-Saclay"
 date: "December 2026"
 ---
 
@@ -34,7 +34,7 @@ every calendar feature is computed in Paris local time (UTC+2 over the whole per
 | Collection outage | one 28 h gap (23 Sep 09:45 → 24 Sep 13:45 UTC) and nine 30-min gaps | slots left empty; the outage separates train and validation |
 | Incomplete snapshots | 36 snapshots: always the same 30 stations or the complementary 50 (both sets mix Paris and suburbs) | unobserved slots, never filled |
 | Closed stations (`is_renting = 0`) | 4 stations, 812 rows, episodes of 1–2 days; a closed station reports ~0 bikes | excluded from the population and from lag sources; sensitivity analysis |
-| Missing capacity | 26 snapshots | capacity is constant per station, so filling it is not a look-ahead |
+| Missing capacity | 1,920 rows (24 snapshots per station) | capacity is constant per station, so filling it is not a look-ahead |
 | bikes + docks > capacity | 2,256 rows, 73 % from station 45504 | fill ratio = bikes / (bikes + docks) |
 | Possibly frozen station | 45504 is unchanged in 89 % of consecutive snapshots (median station: 38 %) | kept, described; results unchanged without it |
 | `source_updated_at` | lags the collection by ~1 h and often does not move when the bike count does | not used |

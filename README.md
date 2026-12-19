@@ -1,6 +1,6 @@
 # Vélib' sous tension — Question A: *departure impossible*
 
-M2 Data Science project (Université Paris-Saclay). Can we anticipate, **30 or 60 minutes ahead**, that a Vélib'
+M2 Data Science project (Université Paris-Saclay), by **Zhenxuan SUN** and **Duc Hoang Viet NGUYEN** (binôme). Can we anticipate, **30 or 60 minutes ahead**, that a Vélib'
 station will have **fewer than 2 bikes available**?
 
 ## Exact target
